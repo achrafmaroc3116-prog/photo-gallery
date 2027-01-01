@@ -1,0 +1,32 @@
+body { margin: 0; color: #153831; background: #f8f6ee; font-family: Georgia, serif; }
+main { width: min(92%, 900px); margin: 4vh auto; }
+header, section { display: flex; justify-content: space-between; align-items: baseline; gap: 2vw; }
+h1 { font-weight: normal; font-size: clamp(36px, 6vw, 68px); letter-spacing: -.05em; margin: 0 0 18px; }
+small, figcaption { font: 600 clamp(10px, 1.2vw, 13px) Arial, sans-serif; letter-spacing: .09em; text-transform: uppercase; }
+small { text-align: right; }
+#image {
+  box-sizing: border-box;
+  height: clamp(235px, 47vh, 490px);
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: #163f39 url('') center / contain no-repeat;
+  color: white;
+  text-align: center;
+  font-size: clamp(20px, 3vw, 30px);
+}
+#image:not(.active)::before {
+  content: "";
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #f5bb78;
+  align-self: end;
+}
+#image:not(.active)::after { content: ""; }
+#image.active { align-items: end; box-shadow: inset 0 -100px 75px -45px #000b; text-shadow: 0 1px 5px black; }
+section { margin-top: 20px; }
+figure { flex: 1; min-width: 0; margin: 0; }
+.preview { display: block; width: 100%; height: clamp(90px, 18vh, 175px); object-fit: cover; cursor: zoom-in; }
+.preview:hover, .preview:focus-visible { outline: 3px solid #b45a26; outline-offset: 3px; }
+figcaption { margin-top: 12px; }

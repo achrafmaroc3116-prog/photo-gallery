@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wild Light | Interactive Photo Gallery</title>
+  <link rel="stylesheet" href="gallery.css">
+  <script src="gallery.js" defer></script>
+</head>
+<body>
+  <main>
+    <header><h1>Wild Light</h1><small>Landscape studies &nbsp; / &nbsp; 01–03</small></header>
+    <div id="image" aria-live="polite">Hover over an image below to display here.</div>
+    <section aria-label="Landscape photographs">
+      <figure>
+        <img class="preview" tabindex="0" alt="A quiet lake beneath the mountains"
+          src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1200&amp;q=85"
+          onmouseover="upDate(this)" onmouseout="undo()" onfocus="upDate(this)" onblur="undo()">
+        <figcaption>01 &nbsp; Still water</figcaption>
+      </figure>
+      <figure>
+        <img class="preview" tabindex="0" alt="Sunlight filtering through the forest"
+          src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200&amp;q=85"
+          onmouseover="upDate(this)" onmouseout="undo()" onfocus="upDate(this)" onblur="undo()">
+        <figcaption>02 &nbsp; Forest light</figcaption>
+      </figure>
+      <figure>
+        <img class="preview" tabindex="0" alt="A rugged peak rising into the sky"
+          src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1200&amp;q=85"
+          onmouseover="upDate(this)" onmouseout="undo()" onfocus="upDate(this)" onblur="undo()">
+        <figcaption>03 &nbsp; High country</figcaption>
+      </figure>
+    </section>
+  </main>
+</body>
+</html>
